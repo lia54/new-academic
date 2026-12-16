@@ -76,7 +76,7 @@ user_groups:
 - Visitors
   
 ---
-I hold a Ph.D. in Computer Science (CS) from Florida International University (FIU), where I was a member of the Systems Research Laboratory (SyLab) under the supervision of Professor Raju Rangaswami (<https://users.cs.fiu.edu/~raju/WWW/>). My research interests include storage systems, distributed systems, machine learning (ML), and artificial intelligence (AI). In previous projects, I designed and implemented novel machine learning-based caching algorithms that significantly enhanced system performance. I also designed distributed storage features and distributed caching solutions for cloud data centers. During my doctoral studies, I interned at Microsoft Research (MSR) in Cambridge, UK, where I contributed to “Project Silica,” and at Seagate Technology, where I worked on the “CORTX” open-source project. Previously, I earned a bachelor’s degree in Telecommunications and Electronics Engineering in 2014.
+I hold a Ph.D. in Computer Science (CS) from Florida International University (FIU). My research interests include storage systems, distributed systems, machine learning (ML), and artificial intelligence (AI). In previous projects, I designed and implemented novel machine learning-based caching algorithms that significantly enhanced system performance. I also designed distributed storage features and distributed caching solutions for cloud data centers. During my doctoral studies, I interned at Microsoft Research (MSR) in Cambridge, UK, where I contributed to “Project Silica,” and at Seagate Technology, where I worked on the “CORTX” open-source project. Previously, I earned a bachelor’s degree in Telecommunications and Electronics Engineering in 2014.
 
 
 
